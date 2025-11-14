@@ -21,6 +21,7 @@ node solution.js
 When you run the solution, you should see the following output:
 
 ```
+Bart, Lisa, Maggie & Homer
 Bart, Lisa & Maggie
 Bart & Lisa
 Bart
